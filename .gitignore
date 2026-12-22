@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local 3D exports & tiles
+/data/
+*.obj
+*.mtl
+*.gml
+*.zip
+*.3mx
+*.3sm
