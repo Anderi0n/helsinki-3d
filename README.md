@@ -1,1 +1,0 @@
-# helsnki-3d
